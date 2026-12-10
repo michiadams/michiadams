@@ -7,3 +7,5 @@ to the https://pypi.org/ website for access to Python's libraries for efficiency
 GP Booking System is a Program that acts to help a GP surgery manage patients and appointments. It allows users to add, remove and search for patients using patient 
 personal details (input from the user), it books appointments and allows you to view free time slots. It also saves patient and appointment information in a file so 
 that the data isn't lost when the program closes. The overall goal was just to make managing patients and appointments easier. 
+
+side note: this was done on my IntelliJ app where my Github account is not linked, I unfortunately realised too late and pasted it on a Jupyter notebook, hope that is okay!
